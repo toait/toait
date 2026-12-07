@@ -1,3 +1,3 @@
-module github.com/toait/toait
+module toait.com/agent
 
 go 1.27
